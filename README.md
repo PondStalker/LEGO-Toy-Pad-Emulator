@@ -21,7 +21,7 @@ Only get it from github.com/PondStalker, the release page has fingerprints if yo
 ```
 
 4. Make sure plugins are on in the GoldHEN settings
-5. Open `LEGO Toy Pad.exe` and hit Find my PS4, or type in its IP (Settings > Network > View Connection Status) and port 2121
+5. Unzip everything first, then open `LEGO Toy Pad.exe` and hit Find my PS4, or type in its IP (Settings > Network > View Connection Status) and port 2121. Keep the exe in the same folder as `parts`
 6. Start the game, once it says Toy pad is awake you're good
 
 ## Wanna use your real toy pad?
@@ -43,6 +43,6 @@ Check the game version, the plugins.ini lines, that plugins are on in GoldHEN an
 Take those 2 lines out of plugins.ini. Your toys stay on the PS4 in `/data/legopad` till you delete them.
 
 ## Don't trust the exe?
-`source` has all the code. Run `source/app/legopad.py` with Python, or build the exe yourself with `pip install pyinstaller pywebview` then `pyinstaller --onefile --windowed --add-data "ui;ui" --add-data "toys.json;." legopad.py`.
+All the code is in `source` on the GitHub page. Run `source/app/legopad.py` with Python, or build the exe yourself with `pip install pyinstaller pywebview` then `pyinstaller --windowed --add-data "ui;ui" --add-data "toys.json;." legopad.py`.
 
 No game files in here. Not made by or connected to LEGO, WB, TT Games or Sony.
