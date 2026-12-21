@@ -1,7 +1,7 @@
-# LEGO Toy Pad
+# LEGO Toy Pad Emulator
 by PondStalker
 
-Play LEGO Dimensions on a PS4 without the toy pad. Pick any character, vehicle or gadget on your PC and it shows up in the game. Vehicle upgrades save too.
+Play LEGO Dimensions on a PS4 without the toy pad. Pick any character, vehicle or gadget on your PC and it shows up in the game. Vehicle upgrades save too. Only works on PS4 with GoldHEN for now.
 
 Only get it from github.com/PondStalker, the release page has fingerprints if you wanna check your download.
 
