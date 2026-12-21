@@ -22,7 +22,7 @@ import toys  # noqa: E402
 import link  # noqa: E402
 from link import Say  # noqa: E402
 
-INI = os.path.join(link.MINE or HERE, "settings.ini")
+INI = os.path.join(link.store(HERE), "settings.ini")
 UI = os.path.join(HERE, "ui")
 DIR = "/data/legopad"
 PLUGIN = (0, 12)                 # the plugin in this zip: an older one on the PS4 gets a message

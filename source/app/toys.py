@@ -94,8 +94,8 @@ def number_of(d):
 
 def catalog():
     """[{key, id, name, world, kind, file, does}] sorted by name."""
-    with open(os.path.join(HERE, "toys.json"), encoding="utf-8") as f:
-        out = json.load(f)
+    import link
+    out = json.loads(link.part(HERE, "toys.json"))
     for e in out:
         e["key"] = "%s%d" % ("c" if e["kind"] == "Character" else "v", e["id"])
         e["file"] = e["key"] + ".bin"
